@@ -2,6 +2,12 @@
 
 All notable changes to `enum-helpers` will be documented in this file.
 
+## 2.0.1 - 2026-03-17
+
+### Added
+
+-   Added support for Laravel 13.
+
 ## 2.0.0 - 2025-10-05
 
 ### Changed
